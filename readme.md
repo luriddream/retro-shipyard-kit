@@ -4,10 +4,12 @@
 
 This kit contains:
 
-- crate (2 styles)
-- container (1 style)
-- barrel (1 style)
-- warehouse (1 style)
+- crate (3 styles)
+- container (2 styles)
+- barrel
+- warehouse
+- traffic cone
+- mooring bollard
 
 and more coming!
 
